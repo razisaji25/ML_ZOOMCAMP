@@ -76,6 +76,7 @@ Project_Mid/
   app.py                    FastAPI service
   model/model.joblib        trained model (small, committed)
   model/metrics.json        validation and test metrics
+  model/final_config.json   hyperparameters chosen in the notebook, read by train.py
   example_request.json      sample request body for the API
   requirements.txt          packages for training and the API
   requirements-notebook.txt requirements.txt plus Jupyter and plotting packages
@@ -149,7 +150,7 @@ Running `python download_data.py` with no arguments downloads all nine datasets,
 python train.py
 ```
 
-This takes about 20 seconds. It rebuilds the features, trains on 2010 to 2021, calibrates on 2022 to 2023, reports the validation and test metrics, and writes `model/model.joblib` and `model/metrics.json`. It also compares the test numbers with the ones recorded from the notebook (`data/final_config.json`); on my machine the differences are 0.00000.
+This takes about 20 seconds. It rebuilds the features, trains on 2010 to 2021, calibrates on 2022 to 2023, reports the validation and test metrics, and writes `model/model.joblib` and `model/metrics.json`. The hyperparameters come from `model/final_config.json`, the configuration chosen in the notebook. It also compares the test numbers with the ones recorded there; on my machine the differences are 0.00000.
 
 ### 5. Score a mine from the command line
 

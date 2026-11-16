@@ -5,7 +5,8 @@ Run from the Project_Mid folder:
 
 Steps: build features -> train on 2010-2021 -> calibrate on 2022-2023 -> measure on 2024 onward.
 Output: model/model.joblib and model/metrics.json.
-Parameters come from data/final_config.json (chosen in the notebook).
+Parameters come from model/final_config.json, a committed copy of the configuration chosen in the
+notebook (the notebook itself writes data/final_config.json, which is not in the repository).
 """
 import json
 from pathlib import Path
@@ -52,7 +53,7 @@ def recall_at_top(y, p, frac):
 
 
 def main():
-    cfg = json.loads((DATA_DIR / "final_config.json").read_text())
+    cfg = json.loads((MODEL_DIR / "final_config.json").read_text())
     assert cfg["calibration"] == "sigmoid", "train.py only handles sigmoid calibration"
     assert cfg["features"] == F.FEATURES, "feature list in the config differs from features.py"
 
