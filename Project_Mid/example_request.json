@@ -1,0 +1,7 @@
+{
+  "inj_lag1": 0, "inj_lag2": 0, "inj_lag3": 1, "inj_lag4": 3, "inj_lag5": 1, "inj_lag6": 0, "inj_lag7": 0,
+  "n_injuries": 0, "inj_last4": 1, "inj_last8": 5, "serious_last4": 1, "qtrs_since_injury": 3,
+  "log_hours": 10.9742, "log_employees": 4.3175, "log_production": 0.0, "hours_last4": 155223,
+  "hours_change": 0.6389, "inj_rate_last4": 1.2885, "n_subunits": 2, "qtrs_reported": 106,
+  "quarter_of_year": 3, "coal_metal": "M", "mine_type": "Surface", "state": "CA"
+}

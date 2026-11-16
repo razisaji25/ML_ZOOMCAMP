@@ -19,3 +19,6 @@ Thumbs.db
 
 # Personal notes / explanations (not for git)
 penjelasan_*.md
+
+# MSHA raw data (re-create with: uv run python Project_Mid/download_data.py)
+Project_Mid/data/
