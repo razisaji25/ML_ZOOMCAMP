@@ -21,7 +21,7 @@ All data comes from the [MSHA open government data](https://arlweb.msha.gov/Open
 | Accidents | injury counts per quarter (the target and the injury history features) |
 | Inspections, Violations, PersonalHealthSamples, NoiseSamples, QuartzSamples, CoalDustSamples | tested as extra features in the notebook, not in the final model |
 
-The raw data is not stored in the repository. `download_data.py` fetches it.
+The raw data is not stored in the repository. `download_data.py` fetches it. The numbers in this README and in the notebook come from the snapshot I downloaded in November 2026; MSHA updates the files, so a later download can differ slightly.
 
 ## What I found
 
@@ -150,7 +150,7 @@ Running `python download_data.py` with no arguments downloads all nine datasets,
 python train.py
 ```
 
-This takes about 20 seconds. It rebuilds the features, trains on 2010 to 2021, calibrates on 2022 to 2023, reports the validation and test metrics, and writes `model/model.joblib` and `model/metrics.json`. The hyperparameters come from `model/final_config.json`, the configuration chosen in the notebook. It also compares the test numbers with the ones recorded there; on my machine the differences are 0.00000.
+This takes about 20 seconds. It rebuilds the features, trains on 2010 to 2021, calibrates on 2022 to 2023, reports the validation and test metrics, and writes `model/model.joblib` and `model/metrics.json`. The hyperparameters come from `model/final_config.json`, the configuration chosen in the notebook. It also compares the test numbers with the ones recorded there. With the same data snapshot I used the differences are 0.00000. MSHA refreshes these files from time to time: when I re-ran everything on a fresh download the test set had 109,722 rows instead of 109,656 and the metrics moved by less than 0.0001, so expect tiny differences rather than identical digits.
 
 ### 5. Score a mine from the command line
 
