@@ -1,0 +1,10 @@
+val_accuracy per epoch: [0.762, 0.795, 0.815, 0.815, 0.818, 0.827, 0.824, 0.821, 0.818, 0.818]
+
+file checkpoint yang tersimpan (satu per perbaikan):
+  head_v1_01_0.762.keras  (258 KB)
+  head_v1_02_0.795.keras  (258 KB)
+  head_v1_03_0.815.keras  (258 KB)
+  head_v1_05_0.818.keras  (258 KB)
+  head_v1_06_0.827.keras  (258 KB)
+
+muat kembali head_v1_06_0.827.keras: val_accuracy = 0.827

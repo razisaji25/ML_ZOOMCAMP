@@ -1,0 +1,7 @@
+      lr  train_akhir  val_akhir  val_terbaik  epoch_terbaik     gap
+  0.0001        0.781      0.795        0.795             10  -0.013
+   0.001        0.953      0.818        0.827              6   0.135
+    0.01        0.934      0.730        0.786              7   0.203
+     0.1        0.911      0.754        0.783              7   0.157
+gambar disimpan: D:\Projectku\BigData\MLZOOMCAMP\07_Deep_Learning\lesson\outputs\06_lr_train.png
+gambar disimpan: D:\Projectku\BigData\MLZOOMCAMP\07_Deep_Learning\lesson\outputs\06_lr_val.png

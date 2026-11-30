@@ -1,0 +1,32 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795664858.214650   10212 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795664861.282286   10212 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+D:\Projectku\BigData\MLZOOMCAMP\07_Deep_Learning\lesson\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/10
+96/96 - 104s - 1s/step - accuracy: 0.6033 - loss: 1.1846 - val_accuracy: 0.7507 - val_loss: 0.7255
+Epoch 2/10
+96/96 - 96s - 997ms/step - accuracy: 0.7402 - loss: 0.7518 - val_accuracy: 0.7859 - val_loss: 0.6250
+Epoch 3/10
+96/96 - 93s - 971ms/step - accuracy: 0.7761 - loss: 0.6566 - val_accuracy: 0.8006 - val_loss: 0.5859
+Epoch 4/10
+96/96 - 96s - 999ms/step - accuracy: 0.8018 - loss: 0.5926 - val_accuracy: 0.8123 - val_loss: 0.5762
+Epoch 5/10
+96/96 - 95s - 989ms/step - accuracy: 0.8295 - loss: 0.5109 - val_accuracy: 0.7859 - val_loss: 0.5864
+Epoch 6/10
+96/96 - 101s - 1s/step - accuracy: 0.8272 - loss: 0.5152 - val_accuracy: 0.7889 - val_loss: 0.5980
+Epoch 7/10
+96/96 - 102s - 1s/step - accuracy: 0.8452 - loss: 0.4446 - val_accuracy: 0.8182 - val_loss: 0.5815
+Epoch 8/10
+96/96 - 102s - 1s/step - accuracy: 0.8673 - loss: 0.3943 - val_accuracy: 0.8006 - val_loss: 0.5936
+Epoch 9/10
+96/96 - 101s - 1s/step - accuracy: 0.8641 - loss: 0.3763 - val_accuracy: 0.8123 - val_loss: 0.5945
+Epoch 10/10
+96/96 - 98s - 1s/step - accuracy: 0.8761 - loss: 0.3553 - val_accuracy: 0.8094 - val_loss: 0.6064
+waktu latih dengan augmentasi: 16.5 menit
+
+                       train_akhir  val_akhir  val_terbaik    gap
+tanpa augmentasi             0.972      0.804        0.830  0.168
+dengan augmentasi            0.876      0.809        0.818  0.067

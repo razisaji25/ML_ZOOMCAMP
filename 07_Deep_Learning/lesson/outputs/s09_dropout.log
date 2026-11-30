@@ -1,0 +1,6 @@
+droprate=0.0  train_akhir=0.999  val_akhir=0.812  val_terbaik=0.812 (epoch 24)  rata2_val_10_epoch_terakhir=0.810  gap=0.187
+droprate=0.2  train_akhir=0.997  val_akhir=0.821  val_terbaik=0.830 (epoch 6)  rata2_val_10_epoch_terakhir=0.804  gap=0.176
+droprate=0.5  train_akhir=0.964  val_akhir=0.812  val_terbaik=0.833 (epoch 7)  rata2_val_10_epoch_terakhir=0.809  gap=0.152
+droprate=0.8  train_akhir=0.739  val_akhir=0.818  val_terbaik=0.827 (epoch 28)  rata2_val_10_epoch_terakhir=0.811  gap=-0.079
+gambar disimpan: D:\Projectku\BigData\MLZOOMCAMP\07_Deep_Learning\lesson\outputs\09_dropout_val.png
+gambar disimpan: D:\Projectku\BigData\MLZOOMCAMP\07_Deep_Learning\lesson\outputs\09_dropout_train.png

@@ -1,0 +1,7 @@
+.venv/
+data/
+cache/
+outputs/*.keras
+outputs/*.h5
+*.weights.h5
+__pycache__/

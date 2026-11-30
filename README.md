@@ -45,5 +45,6 @@ A Jupyter kernel named **"Python (mlzoomcamp)"** is registered from this environ
 | [04_Metriks](04_Metriks) | Evaluation metrics for classification (ROC AUC, precision/recall, F1, cross-validation). |
 | [05_Deployment](05_Deployment) | Serving a lead-scoring model with FastAPI and Docker. |
 | [06_Trees](06_Trees) | Decision trees, random forests and XGBoost on car fuel efficiency. |
+| [07_Deep_Learning](07_Deep_Learning) | Deep learning with Keras 3 / PyTorch on CPU: transfer learning, lesson module (ID/EN) and Homework 8. |
 
 Each folder has its own `README.md` describing its specific contents in more detail.

@@ -1,0 +1,21 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795669485.494032   15920 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795669487.612599   15920 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+head terbaik: head_299_23_0.909.keras
+model utuh disimpan: clothing_xception_299.keras (85 MB)
+TEST (372 gambar, model utuh): accuracy=0.9032 loss=0.3362  [38 dtk]
+
+file: 01033304-f9a4-48c4-af65-677512880fae.jpg
+kelas           logit  probabilitas
+pants           12.60         1.000
+shorts           3.46         0.000
+dress            0.30         0.000
+outwear         -2.70         0.000
+skirt           -4.04         0.000
+shirt           -4.43         0.000
+hat             -4.90         0.000
+t-shirt         -4.96         0.000
+shoes           -5.12         0.000
+longsleeve      -6.64         0.000

@@ -1,0 +1,50 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795664309.653136   28076 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795664315.234105   28076 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+  [train 150px] batch 0  (2 dtk)
+  [train 150px] batch 20  (31 dtk)
+  [train 150px] batch 40  (66 dtk)
+  [train 150px] batch 60  (114 dtk)
+  [train 150px] batch 80  (156 dtk)
+  train 150px: (3068, 2048) selesai dalam 182 dtk
+  [validation 150px] batch 0  (2 dtk)
+  validation 150px: (341, 2048) selesai dalam 22 dtk
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+semua fitur siap dalam 210 dtk; shape train: (3068, 2048)
+Model: "functional"
++--------------------------------------------------------------------------+
+| Layer (type)                    | Output Shape           |       Param # |
+|---------------------------------+------------------------+---------------|
+| input_layer_2 (InputLayer)      | (None, 2048)           |             0 |
+|---------------------------------+------------------------+---------------|
+| dense (Dense)                   | (None, 10)             |        20,490 |
++--------------------------------------------------------------------------+
+ Total params: 20,490 (80.04 KB)
+ Trainable params: 20,490 (80.04 KB)
+ Non-trainable params: 0 (0.00 B)
+Epoch 1/10
+96/96 - 3s - 28ms/step - accuracy: 0.6659 - loss: 1.2234 - val_accuracy: 0.7566 - val_loss: 0.9592
+Epoch 2/10
+96/96 - 0s - 5ms/step - accuracy: 0.8070 - loss: 0.5997 - val_accuracy: 0.7625 - val_loss: 1.0568
+Epoch 3/10
+96/96 - 0s - 5ms/step - accuracy: 0.8403 - loss: 0.5575 - val_accuracy: 0.7390 - val_loss: 1.5091
+Epoch 4/10
+96/96 - 0s - 5ms/step - accuracy: 0.8540 - loss: 0.5249 - val_accuracy: 0.7742 - val_loss: 1.5488
+Epoch 5/10
+96/96 - 0s - 5ms/step - accuracy: 0.8787 - loss: 0.4534 - val_accuracy: 0.7302 - val_loss: 1.7465
+Epoch 6/10
+96/96 - 0s - 5ms/step - accuracy: 0.9051 - loss: 0.3177 - val_accuracy: 0.7537 - val_loss: 1.5727
+Epoch 7/10
+96/96 - 0s - 4ms/step - accuracy: 0.9068 - loss: 0.2999 - val_accuracy: 0.7830 - val_loss: 1.4077
+Epoch 8/10
+96/96 - 0s - 4ms/step - accuracy: 0.9241 - loss: 0.2509 - val_accuracy: 0.7654 - val_loss: 1.5023
+Epoch 9/10
+96/96 - 0s - 5ms/step - accuracy: 0.9505 - loss: 0.1523 - val_accuracy: 0.7566 - val_loss: 1.5976
+Epoch 10/10
+96/96 - 0s - 5ms/step - accuracy: 0.9599 - loss: 0.1239 - val_accuracy: 0.7713 - val_loss: 1.6434
+waktu latih 10 epoch: 7.1 dtk
+val_accuracy akhir: 0.771 | terbaik: 0.783 | train_accuracy akhir: 0.960
+
+Bukti kesetaraan jalur cache vs model utuh:
+  selisih maksimum logit: 1.9073486328125e-05

@@ -1,0 +1,5 @@
+inner= None  parameter head=   20,490  val_terbaik=0.827  val_akhir=0.818  gap=0.135
+inner=   10  parameter head=   20,600  val_terbaik=0.783  val_akhir=0.783  gap=0.133
+inner=  100  parameter head=  205,910  val_terbaik=0.804  val_akhir=0.783  gap=0.202
+inner= 1000  parameter head=2,059,010  val_terbaik=0.795  val_akhir=0.783  gap=0.207
+gambar disimpan: D:\Projectku\BigData\MLZOOMCAMP\07_Deep_Learning\lesson\outputs\08_inner_val.png
